@@ -25,6 +25,23 @@ and do not need to be served (harmless if they are).
 
 ## Unreleased
 
+### Minuteman Press of EGV: their logo, and what they do
+Both asked for by the exhibitor on 29 November, by WhatsApp through Mariam
+Ezzy, and passed on by Hani.
+
+**The logo** replaces the "MP" monogram. It is cropped from the image they
+sent, which arrived as a screenshot, so it is soft at full size; on the card
+it is shown small and reads cleanly. A proper logo file would be a straight
+swap for `img/exhibitor-minuteman-press-of-egv.jpg`.
+
+**The description** now reads "Commercial printing and promotional products."
+They asked for the category line to say that. That line is the pavilion, one
+of the eight the page filters by, so it stays as the committee's sheet has it
+(Retail & Consumer Goods) and their wording goes underneath as the card's
+description, on Hani's decision.
+
+Deploy: copy `index.html` and `img/exhibitor-minuteman-press-of-egv.jpg`.
+
 ### Ammar Saifuddin: a new photo again
 Supplied by Hani on 23 November, replacing the one that went in on
 18 November. Cropped square around the face at 360×360 like the others. Same
