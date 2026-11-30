@@ -25,6 +25,40 @@ and do not need to be served (harmless if they are).
 
 ## Unreleased
 
+### Insights for Manufacturers: Turan Quettawala removed
+Hani sent the session card with two things circled for removal: Turan
+Quettawala's half of the description ("From 12:00 to 12:30, Turan Quettawala
+of Jafferjees…") and his speaker chip. Both are gone. The session now reads
+"Exporting 101 — the practical challenges of entering foreign markets, with
+Demitrus T. Evans of the Illinois District Export Council.", with Demitrus T.
+Evans as its one named speaker and "More speakers to follow." underneath.
+
+Two things followed from that and were not circled:
+
+- **The "From 12:30 to 1:00," lead-in is gone too.** It sat inside the circle
+  and only made sense beside a first half. Whether Exporting 101 now takes the
+  whole hour is the committee's to say.
+- **He is off the speaker grid as well**, with his bio and photo, since he no
+  longer has a session on the page. The hero's Speakers tile drops from 21
+  to 20.
+
+Jafferjees itself is untouched: it is still on the exhibitor floor and among
+the sponsors.
+
+Avatar tints for the speakers after him each moved one along, matching what
+the React page now derives.
+
+Deploy: copy `index.html` and delete `img/speaker-turan-quettawala.jpg` from
+the web root.
+
+### Hussain Ezzy: a new photo
+Supplied by Hani on 29 November. Cropped square around the face at 360×360
+like the others. Same filename, so no markup changed; a returning visitor may
+see the old photo until their browser's cached copy expires. He is listed
+under "Working with the Government: Practical Workshop".
+
+Deploy: copy `img/speaker-hussain-ezzy.jpg`.
+
 ### AI panel: five speakers, Alifya Kagalwala removed
 Shams sent the Sunday 10:00 session as it should read: "How AI can help SMBs
 Grow Revenue and Scale Their Business", with panel speakers Mufaddal Khambaty,
