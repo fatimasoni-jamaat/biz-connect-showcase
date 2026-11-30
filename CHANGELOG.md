@@ -25,6 +25,27 @@ and do not need to be served (harmless if they are).
 
 ## Unreleased
 
+### AI panel: five speakers, Alifya Kagalwala removed
+Shams sent the Sunday 10:00 session as it should read: "How AI can help SMBs
+Grow Revenue and Scale Their Business", with panel speakers Mufaddal Khambaty,
+Abdeali Nagarwala, Yusuf Hakim, Mustansir Saifuddin and Shabbir Tapal.
+
+The title and those five were already on the page, in that order. The one
+difference was a sixth speaker, Alifya Kagalwala, who is not in his list. On
+Hani's instruction she comes off the page entirely: the AI session's speaker
+row, the speaker grid and her photo. The hero's Speakers tile drops from 22
+to 21.
+
+The title keeps the capitalisation it already had on the page; the words are
+the same as Shams's.
+
+Avatar tints are assigned by position in the speaker list, so the speakers
+after her each moved one tint along, matching what the React page now
+derives. Tints only show where a photo fails to load.
+
+Deploy: copy `index.html` and delete `img/speaker-alifya-kagalwala.jpg` from
+the web root.
+
 ### Minuteman Press of EGV: their logo, and what they do
 Both asked for by the exhibitor on 29 November, by WhatsApp through Mariam
 Ezzy, and passed on by Hani.
