@@ -25,6 +25,27 @@ and do not need to be served (harmless if they are).
 
 ## Unreleased
 
+### Sunday 1:00 pm: OPEN Introduction with Aamir Chalisa
+Hani asked for "Aamir Chalisa, OPEN introduction" to be added on Sunday 6
+December at 1:00 pm, and sent his portrait and bio.
+
+- **Agenda:** the Sunday 1:00 pm cell now holds two cards, OPEN Introduction
+  at 1:00 pm and Sell Differently at 1:20 pm. Saturday's side of the row is
+  unchanged. No description was supplied for the introduction, so its card is
+  a title and a speaker.
+- **Speaker grid:** Aamir Chalisa is added as "Chairman, OPEN Chicago", with a
+  collapsed bio. The bio is his supplied text condensed to the third-person
+  form the other bios use. It was not checked independently.
+- **Photo:** `img/speaker-aamir-chalisa.jpg`, cropped from the image supplied.
+- **Counts:** the hero Speakers tile goes from 20 to 21 and Sessions from 12
+  to 13. Sessions counts every named non-keynote row in the agenda, so the
+  introduction counts as one.
+- Adding a speaker mid-list moves the avatar tints behind the photos for the
+  speakers after him, so 14 inline tint values changed. They only show if a
+  photo fails to load.
+
+Deploy: copy `index.html` and `img/speaker-aamir-chalisa.jpg`.
+
 ### Sell Differently now starts at 1:20 pm on Sunday
 Hani asked for the Sunday 6 December session "Sell Differently: the mindset
 shift that changes everything" to show a 1:20 pm start instead of 1:00 pm.
