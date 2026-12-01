@@ -25,6 +25,30 @@ and do not need to be served (harmless if they are).
 
 ## Unreleased
 
+### Insights for Manufacturers becomes a moderated export panel
+Hani marked the body of the Sunday 12:00 pm card and sent replacement text: a
+new description, a moderator and six panelists.
+
+- **Card:** the "Exporting 101" description and "More speakers to follow" are
+  gone. The card now carries the new description, then "Moderator" (Sam Odeh)
+  and "Panelists" (Dan Kim, Kevin Kim, Mariel Husanga, Demitrus T. Evans, Tom
+  Neylon, Lisa Waller), one per line with a title and what each covers. The
+  session title is unchanged.
+- **Speaker grid:** the six new names are added under Insights for
+  Manufacturers, with titles and no bios. The hero Speakers tile goes from 21
+  to 27. Sessions stays at 13.
+- **No portraits were supplied** for the six, so they show initials. Adding
+  `img/speaker-<name>.jpg` (for example `img/speaker-sam-odeh.jpg`) is all a
+  portrait needs; the markup already points at it.
+- **Spelling:** the text sent spells one panelist "Demitruis Evans". She stays
+  "Demitrus T. Evans", as the committee's 9 Nov document has her. On this card
+  her line reads "TEIL Firms", as sent; her speaker card keeps the fuller
+  title.
+- Names and titles are published as supplied and were not checked
+  independently.
+
+Deploy: copy `index.html`.
+
 ### Sunday 1:00 pm: OPEN Introduction with Aamir Chalisa
 Hani asked for "Aamir Chalisa, OPEN introduction" to be added on Sunday 6
 December at 1:00 pm, and sent his portrait and bio.
