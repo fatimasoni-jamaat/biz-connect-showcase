@@ -25,6 +25,14 @@ and do not need to be served (harmless if they are).
 
 ## Unreleased
 
+### Manufacturing Opportunities: "Further speakers to be announced." removed
+Hani marked the line on the Saturday 2:00 pm card and asked for it to come
+off. The description and Willette LeGrant's speaker chip are unchanged. The
+description still names the Illinois Manufacturing Association, which has no
+speaker attached.
+
+Deploy: copy `index.html`.
+
 ### Insights for Manufacturers becomes a moderated export panel
 Hani marked the body of the Sunday 12:00 pm card and sent replacement text: a
 new description, a moderator and six panelists.
