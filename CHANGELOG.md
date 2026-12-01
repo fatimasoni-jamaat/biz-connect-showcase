@@ -25,6 +25,18 @@ and do not need to be served (harmless if they are).
 
 ## Unreleased
 
+### Sell Differently now starts at 1:20 pm on Sunday
+Hani asked for the Sunday 6 December session "Sell Differently: the mindset
+shift that changes everything" to show a 1:20 pm start instead of 1:00 pm.
+
+The agenda has one time rail shared by both days, and Saturday's 1:00 pm
+workshop in the same row still starts on the hour, so the rail keeps reading
+1:00 pm. The Sell Differently card now carries its own label, "Starts 1:20
+pm", above the title. On phones, where the rail is replaced by a time on each
+card, that card reads 1:20 pm. No end time was given, so none is shown.
+
+Deploy: copy `index.html`.
+
 ### Seven exhibitor logos, taken from the exhibitors' own websites
 Hani asked for logos on the exhibitor cards that had only a monogram. Seven
 now have one: AMAZ, Avicenna Clinical Research, DM Clinical Research, Raihaan
