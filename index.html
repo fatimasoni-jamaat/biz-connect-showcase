@@ -503,6 +503,9 @@ section{scroll-margin-top:calc(var(--parent-nav-h) + 78px)}
 .spk-list{flex-direction:column;flex-wrap:nowrap;gap:.75rem}
 .spk-list .spk{align-items:flex-start}
 .spk-list .spk-n small{max-width:none}
+/* the second half of a split hour, inside the same card */
+.sess-part{margin-top:1.1rem;padding-top:1rem;border-top:1px solid var(--rule)}
+.sess-part .sess-note{margin-bottom:0}
 .spk-covers{display:block;font-size:.8rem;color:var(--ink-2);line-height:1.4;margin-top:.15rem}
 /* A named speaker inside a keynote card sits on the violet gradient, where
    the light-surface tokens above are unreadable and the violet avatar disc
@@ -1142,9 +1145,8 @@ footer{background:var(--surface-2);border-top:1px solid var(--rule);padding-bloc
       <article class="sess rv" style="--o:104">
         <p class="sess-when">12:00 pm</p>        <h4>Insights for Manufacturers</h4>
         <!-- 1 Dec: a moderated panel. One person per line, each with a title
-             and what they cover. Nobody on it but Demitrus T. Evans has a
-             portrait yet, so the others show initials; adding
-             img/speaker-<name>.jpg is all a portrait needs. -->
+             and what they cover. The same panel is on Saturday's 2:00 pm card
+             as its 2:30 half; keep the two copies identical. -->
         <p class="sess-note">Meet the federal, state, and industry experts who help Illinois small and midsize businesses reach international customers, finance export sales, and navigate customs and trade requirements.</p>
         <p class="spk-group">Moderator</p>
         <div class="spk-row spk-list">
@@ -1154,7 +1156,7 @@ footer{background:var(--surface-2);border-top:1px solid var(--rule);padding-bloc
         <div class="spk-row spk-list">
           <span class="spk"><span class="spk-av" data-i="DK" style="--av-tint:#4a2470"><img src="img/speaker-dan-kim.jpg" alt="" loading="lazy" onerror="this.remove()"></span><span class="spk-n">Dan Kim<small>Director, Chicago Office, U.S. Commercial Service, U.S. Department of Commerce</small><span class="spk-covers">Federal resources for finding international buyers and trade partners.</span></span></span>
           <span class="spk"><span class="spk-av" data-i="KK" style="--av-tint:#8b4bbf"><img src="img/speaker-kevin-kim.jpg" alt="" loading="lazy" onerror="this.remove()"></span><span class="spk-n">Kevin Kim<small>Asia Pacific Trade Specialist, Office of Trade and Investment, Illinois Department of Commerce and Economic Opportunity</small><span class="spk-covers">State support for Illinois businesses entering Asia Pacific markets.</span></span></span>
-          <span class="spk"><span class="spk-av" data-i="MH" style="--av-tint:#6b2f9e"><img src="img/speaker-mariel-husanga.jpg" alt="" loading="lazy" onerror="this.remove()"></span><span class="spk-n">Mariel Husanga<small>Regional Director, Export-Import Bank of the United States (EXIM)</small><span class="spk-covers">Export financing and credit insurance for small and midsize businesses.</span></span></span>
+          <span class="spk"><span class="spk-av" data-i="MH" style="--av-tint:#6b2f9e"><img src="img/speaker-mariel-huasanga.jpg" alt="" loading="lazy" onerror="this.remove()"></span><span class="spk-n">Mariel Huasanga<small>Regional Director, Export-Import Bank of the United States (EXIM)</small><span class="spk-covers">Export financing and credit insurance for small and midsize businesses.</span></span></span>
           <span class="spk"><span class="spk-av" data-i="DE" style="--av-tint:#4a2470"><img src="img/speaker-demitrus-t-evans.jpg" alt="" loading="lazy" onerror="this.remove()"></span><span class="spk-n">Demitrus T. Evans<small>TEIL Firms</small><span class="spk-covers">International business law and trade compliance.</span></span></span>
           <span class="spk"><span class="spk-av" data-i="TN" style="--av-tint:#8b4bbf"><img src="img/speaker-tom-neylon.jpg" alt="" loading="lazy" onerror="this.remove()"></span><span class="spk-n">Tom Neylon<small>First Financial Bank</small><span class="spk-covers">Commercial banking for businesses selling internationally.</span></span></span>
           <span class="spk"><span class="spk-av" data-i="LW" style="--av-tint:#6b2f9e"><img src="img/speaker-lisa-waller.jpg" alt="" loading="lazy" onerror="this.remove()"></span><span class="spk-n">Lisa Waller<small>Legislative Director, ILDEC, and Chair, Chicago Customs Brokers and Forwarders Association</small><span class="spk-covers">Foreign-trade zones, tariffs, customs, and supply chain logistics.</span></span></span>
@@ -1202,6 +1204,26 @@ footer{background:var(--surface-2);border-top:1px solid var(--rule);padding-bloc
              request; the description above still names the association. -->
         <div class="spk-row">
           <span class="spk"><span class="spk-av" data-i="WL" style="--av-tint:#8b4bbf"><img src="img/speaker-willette-legrant.jpg" alt="" loading="lazy" onerror="this.remove()"></span><span class="spk-n">Willette LeGrant<small>U.S. Small Business Administration</small></span></span>
+        </div>
+        <!-- The 2:30 half, added 1 Dec. It sits inside this card because the
+             description above already splits the hour and no separate title
+             was supplied. Same panel as Sunday 12:00 pm. -->
+        <div class="sess-part">
+          <p class="sess-time">From 2:30 pm</p>
+          <p class="sess-note">Meet the federal, state, and industry experts who help Illinois small and midsize businesses reach international customers, finance export sales, and navigate customs and trade requirements.</p>
+          <p class="spk-group">Moderator</p>
+          <div class="spk-row spk-list">
+            <span class="spk"><span class="spk-av" data-i="SO" style="--av-tint:#6b2f9e"><img src="img/speaker-sam-odeh.jpg" alt="" loading="lazy" onerror="this.remove()"></span><span class="spk-n">Sam Odeh<small>Chair, Illinois District Export Council (ILDEC)</small></span></span>
+          </div>
+          <p class="spk-group">Panelists</p>
+          <div class="spk-row spk-list">
+            <span class="spk"><span class="spk-av" data-i="DK" style="--av-tint:#4a2470"><img src="img/speaker-dan-kim.jpg" alt="" loading="lazy" onerror="this.remove()"></span><span class="spk-n">Dan Kim<small>Director, Chicago Office, U.S. Commercial Service, U.S. Department of Commerce</small><span class="spk-covers">Federal resources for finding international buyers and trade partners.</span></span></span>
+            <span class="spk"><span class="spk-av" data-i="KK" style="--av-tint:#8b4bbf"><img src="img/speaker-kevin-kim.jpg" alt="" loading="lazy" onerror="this.remove()"></span><span class="spk-n">Kevin Kim<small>Asia Pacific Trade Specialist, Office of Trade and Investment, Illinois Department of Commerce and Economic Opportunity</small><span class="spk-covers">State support for Illinois businesses entering Asia Pacific markets.</span></span></span>
+            <span class="spk"><span class="spk-av" data-i="MH" style="--av-tint:#6b2f9e"><img src="img/speaker-mariel-huasanga.jpg" alt="" loading="lazy" onerror="this.remove()"></span><span class="spk-n">Mariel Huasanga<small>Regional Director, Export-Import Bank of the United States (EXIM)</small><span class="spk-covers">Export financing and credit insurance for small and midsize businesses.</span></span></span>
+            <span class="spk"><span class="spk-av" data-i="DE" style="--av-tint:#4a2470"><img src="img/speaker-demitrus-t-evans.jpg" alt="" loading="lazy" onerror="this.remove()"></span><span class="spk-n">Demitrus T. Evans<small>TEIL Firms</small><span class="spk-covers">International business law and trade compliance.</span></span></span>
+            <span class="spk"><span class="spk-av" data-i="TN" style="--av-tint:#8b4bbf"><img src="img/speaker-tom-neylon.jpg" alt="" loading="lazy" onerror="this.remove()"></span><span class="spk-n">Tom Neylon<small>First Financial Bank</small><span class="spk-covers">Commercial banking for businesses selling internationally.</span></span></span>
+            <span class="spk"><span class="spk-av" data-i="LW" style="--av-tint:#6b2f9e"><img src="img/speaker-lisa-waller.jpg" alt="" loading="lazy" onerror="this.remove()"></span><span class="spk-n">Lisa Waller<small>Legislative Director, ILDEC, and Chair, Chicago Customs Brokers and Forwarders Association</small><span class="spk-covers">Foreign-trade zones, tariffs, customs, and supply chain logistics.</span></span></span>
+          </div>
         </div>
       </article>
       <article class="sess rv" style="--o:106">
@@ -1332,8 +1354,8 @@ footer{background:var(--surface-2);border-top:1px solid var(--rule);padding-bloc
         <div class="spk-card-body"><h4>Kevin Kim</h4><p class="spk-title">Asia Pacific Trade Specialist, Office of Trade and Investment, Illinois Department of Commerce and Economic Opportunity</p><p class="spk-session">Insights for Manufacturers</p></div>
       </article>
       <article class="spk-card">
-        <span class="spk-card-av" data-i="MH" style="--av-tint:#6b2f9e"><img src="img/speaker-mariel-husanga.jpg" alt="" loading="lazy" onerror="this.remove()"></span>
-        <div class="spk-card-body"><h4>Mariel Husanga</h4><p class="spk-title">Regional Director, Export-Import Bank of the United States (EXIM)</p><p class="spk-session">Insights for Manufacturers</p></div>
+        <span class="spk-card-av" data-i="MH" style="--av-tint:#6b2f9e"><img src="img/speaker-mariel-huasanga.jpg" alt="" loading="lazy" onerror="this.remove()"></span>
+        <div class="spk-card-body"><h4>Mariel Huasanga</h4><p class="spk-title">Regional Director, Export-Import Bank of the United States (EXIM)</p><p class="spk-session">Insights for Manufacturers</p></div>
       </article>
       <article class="spk-card">
         <span class="spk-card-av" data-i="DE" style="--av-tint:#4a2470"><img src="img/speaker-demitrus-t-evans.jpg" alt="" loading="lazy" onerror="this.remove()"></span>

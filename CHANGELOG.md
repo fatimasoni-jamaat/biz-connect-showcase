@@ -25,6 +25,28 @@ and do not need to be served (harmless if they are).
 
 ## Unreleased
 
+### Export panel added on Saturday at 2:30 pm, with portraits for the panel
+Hani asked for the Illinois District Export Council panel to be added "for
+Dec 5 at 2:30PM" and sent seven portraits, named by file.
+
+- **Saturday 2:00 pm card (Manufacturing Opportunities):** gains a second
+  half under a rule, labelled "From 2:30 pm", with the panel's description,
+  moderator and six panelists. It sits inside the existing card because that
+  card's description already splits the hour ("From 2:00 to 2:30…") and no
+  separate title was supplied.
+- **Sunday 12:00 pm card (Insights for Manufacturers):** unchanged. The same
+  panel is on both days, which Hani confirmed when asked.
+- **Portraits:** new files for Sam Odeh, Dan Kim, Kevin Kim, Mariel Huasanga,
+  Tom Neylon and Lisa Waller, and a replacement for Demitrus T. Evans. Each is
+  a 360px square crop of the image supplied; six of the seven sources were
+  about 270px wide, so they are slightly soft.
+- **Spelling:** "Mariel Husanga" becomes "Mariel Huasanga". The text sent has
+  the first spelling and her portrait's filename the second; EXIM's own staff
+  pages say Huasanga.
+
+Deploy: copy `index.html` and the seven `img/speaker-*.jpg` files (six new,
+one replaced).
+
 ### Manufacturing Opportunities: "Further speakers to be announced." removed
 Hani marked the line on the Saturday 2:00 pm card and asked for it to come
 off. The description and Willette LeGrant's speaker chip are unchanged. The
