@@ -868,18 +868,20 @@ footer{background:var(--surface-2);border-top:1px solid var(--rule);padding-bloc
            with it. The React page derives both from the array instead, so this
            file is the only one where they can drift.
 
-           Speakers is 27, the length of SPEAKERS on the React page — 23 on
+           Speakers is 28, the length of SPEAKERS on the React page — 23 on
            23 Nov, 20 after three came off (see CHANGELOG.md, which is not
-           published), 21 and then 27 on 1 Dec, with one added for the Sunday
-           1:00 pm introduction and six for the 12:00 pm panel. It had gone
+           published), and 28 by the end of 1 Dec, with one added for the Sunday
+           1:00 pm introduction, six for the 12:00 pm panel and one for the
+           Sunday 2:30 pm session. It had gone
            stale twice: 18 when the 3 Nov schedule landed, 20 when Demitrus T.
-           Evans joined on 9 Nov. Sessions is 13 — the named non-keynote rows in
-           the agenda, 13 of 15 since the Sunday 1:00 pm introduction was added
-           on 1 Dec, the two keynotes being advertised separately by
+           Evans joined on 9 Nov. Sessions is 14 — the named non-keynote rows in
+           the agenda, 14 of 16 since the Sunday 1:00 pm introduction and the
+           Sunday 2:30 pm session were added on 1 Dec, the two keynotes being
+           advertised separately by
            the tile's own subtitle. Re-count both after any agenda change. -->
       <li><svg class="ic" aria-hidden="true"><use href="#i-store"></use></svg><b>86</b><span class="g-l">Exhibitors</span><span class="g-s">Signed so far, more to come</span></li>
-      <li><svg class="ic" aria-hidden="true"><use href="#i-users"></use></svg><b>27</b><span class="g-l">Speakers</span><span class="g-s">Confirmed so far, more to come</span></li>
-      <li><svg class="ic" aria-hidden="true"><use href="#i-mic"></use></svg><b>13</b><span class="g-l">Sessions</span><span class="g-s">Plus two keynotes</span></li>
+      <li><svg class="ic" aria-hidden="true"><use href="#i-users"></use></svg><b>28</b><span class="g-l">Speakers</span><span class="g-s">Confirmed so far, more to come</span></li>
+      <li><svg class="ic" aria-hidden="true"><use href="#i-mic"></use></svg><b>14</b><span class="g-l">Sessions</span><span class="g-s">Plus two keynotes</span></li>
       <li><svg class="ic" aria-hidden="true"><use href="#i-ticket"></use></svg><b>Free</b><span class="g-l">Entry</span><span class="g-s">Pre-registration required</span></li>
     </ul>
 
@@ -1122,7 +1124,7 @@ footer{background:var(--surface-2);border-top:1px solid var(--rule);padding-bloc
         <p class="sess-time">Keynote</p>        <h4>CEO Stories</h4>
         <p class="sess-note">Prominent CEOs share their journeys and learnings &mdash; so you don&rsquo;t make the same mistake.</p>
         <div class="spk-row">
-          <span class="spk"><span class="spk-av" data-i="ZR" style="--av-tint:#8b4bbf"><img src="img/speaker-zain-raj.jpg" alt="" loading="lazy" onerror="this.remove()"></span><span class="spk-n">Zain Raj<small>Chairman &amp; CEO, Shapiro+Raj</small></span></span>
+          <span class="spk"><span class="spk-av" data-i="ZR" style="--av-tint:#6b2f9e"><img src="img/speaker-zain-raj.jpg" alt="" loading="lazy" onerror="this.remove()"></span><span class="spk-n">Zain Raj<small>Chairman &amp; CEO, Shapiro+Raj</small></span></span>
         </div>
       </article>
       <p class="sched-hour">12:00 pm</p>
@@ -1226,7 +1228,10 @@ footer{background:var(--surface-2);border-top:1px solid var(--rule);padding-bloc
           </div>
         </div>
       </article>
-      <article class="sess rv" style="--o:106">
+      <!-- Sunday 2:00 pm holds two sessions: Biz Lifecycle, then a 2:30 to
+           3:00 session. Same arrangement as the 1:00 pm cell above. -->
+      <div class="sched-stack" style="--o:106">
+      <article class="sess rv">
         <p class="sess-when">2:00 pm</p>        <h4>Biz Lifecycle: from start to finish</h4>
         <p class="sess-note">Lessons on ideation, starting, sustaining, growing and scaling a business, including women&rsquo;s entrepreneurship.</p>
         <div class="spk-row">
@@ -1237,6 +1242,13 @@ footer{background:var(--surface-2);border-top:1px solid var(--rule);padding-bloc
           <span class="spk"><span class="spk-av" data-i="MZ" style="--av-tint:#4a2470"><img src="img/speaker-munira-zahabi.jpg" alt="" loading="lazy" onerror="this.remove()"></span><span class="spk-n">Munira Zahabi</span></span>
         </div>
       </article>
+      <article class="sess rv">
+        <p class="sess-when">2:30 &ndash; 3:00 pm</p>        <p class="sess-time sess-starts">2:30 &ndash; 3:00 pm</p>        <h4>Growing and scaling your business</h4>
+        <div class="spk-row">
+          <span class="spk"><span class="spk-av" data-i="MM" style="--av-tint:#8b4bbf"><img src="img/speaker-mohammad-millwala.jpg" alt="" loading="lazy" onerror="this.remove()"></span><span class="spk-n">Mohammad Millwala<small>CEO, DM Clinical Research</small></span></span>
+        </div>
+      </article>
+      </div>
       <p class="sched-hour">3:00 pm</p>
       <article class="sess rv" style="--o:7">
         <p class="sess-when">3:00 pm</p>        <h4>Raffles and Networking Bingo</h4>
@@ -1397,8 +1409,12 @@ footer{background:var(--surface-2);border-top:1px solid var(--rule);padding-bloc
         <span class="spk-card-av" data-i="MZ" style="--av-tint:#4a2470"><img src="img/speaker-munira-zahabi.jpg" alt="" loading="lazy" onerror="this.remove()"></span>
         <div class="spk-card-body"><h4>Munira Zahabi</h4><p class="spk-session">Biz Lifecycle</p></div>
       </article>
+      <article class="spk-card">
+        <span class="spk-card-av" data-i="MM" style="--av-tint:#8b4bbf"><img src="img/speaker-mohammad-millwala.jpg" alt="" loading="lazy" onerror="this.remove()"></span>
+        <div class="spk-card-body"><h4>Mohammad Millwala</h4><p class="spk-title">CEO, DM Clinical Research</p><p class="spk-session">Growing and scaling your business</p><details class="spk-more"><summary>Read bio</summary><p>CEO of DM Clinical Research, a network of investigator sites that gives the pharmaceutical industry a large and experienced group of physicians conducting clinical trials. He has led the company since 2006, overseeing its growth and expansion across multiple states. A charter member of the Society for Clinical Research Sites (SCRS), he is active in its global leadership council and in other non-profit organisations that advocate for clinical research sites and professionals, and has co-presented in the MAGI speaker series on new business development and regulatory affairs.</p></details></div>
+      </article>
       <article class="spk-card key">
-        <span class="spk-card-av" data-i="ZR" style="--av-tint:#8b4bbf"><img src="img/speaker-zain-raj.jpg" alt="" loading="lazy" onerror="this.remove()"></span>
+        <span class="spk-card-av" data-i="ZR" style="--av-tint:#6b2f9e"><img src="img/speaker-zain-raj.jpg" alt="" loading="lazy" onerror="this.remove()"></span>
         <div class="spk-card-body"><p class="key-badge">Keynote</p><h4>Zain Raj</h4><p class="spk-title">Chairman &amp; CEO, Shapiro+Raj</p><p class="spk-session">CEO Stories</p><details class="spk-more"><summary>Read bio</summary><p>Journey of entrepreneurship and the joys and struggles. Think beyond the conventional wisdom. Learn about creating and running your business from a different approach &mdash; and personal brand development.</p><p>Zain is the Chairman and CEO of Shapiro+Raj, a top-ten independent insights and inspiration company in North America. He is also the founder and CEO of ZedNext, an ideas incubator that takes an objective and disruptive look at trends to help marketers and business leaders realize their full potential in today&rsquo;s data-driven, AI-obsessed, and insights-led world. His science-based methodologies provide clear and actionable ways to help companies deliver sustainable growth in the continually reshaping landscape.</p></details></div>
       </article>
     </div>
