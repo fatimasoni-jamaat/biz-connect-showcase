@@ -469,6 +469,8 @@ section{scroll-margin-top:calc(var(--parent-nav-h) + 78px)}
   .sched .sess-dayhead:first-of-type{margin-top:0}
   .sess-when{display:block;font-family:"Marcellus",serif;font-size:.95rem;font-variant-numeric:tabular-nums;color:var(--violet);margin-bottom:.35rem}
   .sess.keynote .sess-when{color:var(--hero-gold)}
+  /* the card's own start time is already in .sess-when here */
+  .sess-starts{display:none}
 }
 .sess-dayhead{font-family:"Marcellus",serif;font-size:1.3rem;color:var(--violet);padding-bottom:.6rem;border-bottom:1px solid var(--rule);margin-bottom:0;align-self:end}
 .sess-dayhead small{display:block;font-family:"Archivo",sans-serif;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:var(--ink-3);margin-top:.35rem}
@@ -1143,7 +1145,11 @@ footer{background:var(--surface-2);border-top:1px solid var(--rule);padding-bloc
         </div>
       </article>
       <article class="sess rv" style="--o:105">
-        <p class="sess-when">1:00 pm</p>        <h4>Sell Differently: the mindset shift that changes everything</h4>
+        <!-- Starts at 1:20 pm, not on the hour. The rail beside it still reads
+             1:00 pm because Saturday's workshop in the same row does start
+             then, so the card says its own start time. .sess-starts is the
+             desktop label; on mobile .sess-when already carries it. -->
+        <p class="sess-when">1:20 pm</p>        <p class="sess-time sess-starts">Starts 1:20 pm</p>        <h4>Sell Differently: the mindset shift that changes everything</h4>
         <p class="sess-note">What if your biggest sales barrier isn&rsquo;t your strategy, your skills or your pipeline &mdash; but your mindset? How a shift in perspective can transform the way you sell, influence and win.</p>
         <div class="spk-row">
           <span class="spk"><span class="spk-av" data-i="TA" style="--av-tint:#4a2470"><img src="img/speaker-tasneem-talib-ali.jpg" alt="" loading="lazy" onerror="this.remove()"></span><span class="spk-n">Tasneem Talib Ali</span></span>
