@@ -25,6 +25,30 @@ and do not need to be served (harmless if they are).
 
 ## Unreleased
 
+### Seven exhibitor logos, taken from the exhibitors' own websites
+Hani asked for logos on the exhibitor cards that had only a monogram. Seven
+now have one: AMAZ, Avicenna Clinical Research, DM Clinical Research, Raihaan
+Oudh, Reliant Billing Services LLC, Taza Construction and The Ink Well. Logos
+on the floor go from 49 to 56 of 86.
+
+**How each site was tied to the business.** Each is the domain of the email
+address that exhibitor registered with in the committee's sheet. None was
+found by a name search. Each logo is the one the site's own header uses,
+flattened onto white as a PNG.
+
+**This goes against the rule in CLAUDE.md** that images are not taken from the
+subjects' own sites. It was done on Hani's explicit instruction, and nobody at
+these businesses was asked. A logo supplied by the exhibitor should replace
+the matching `img/exhibitor-<name>.png` if one arrives.
+
+**Still without a logo: 30.** Bohri & Associates (site is a "Coming Soon"
+placeholder), Popular Sign & Fences (site did not respond), Smooth Solutions
+Medspa (site offers only a wave mark), Ambees + Viking (two brands, one
+card), and 26 who registered with a Gmail, Yahoo or Hotmail address, so
+nothing identifies their website.
+
+Deploy: copy `index.html` and the seven new `img/exhibitor-*.png` files.
+
 ### iThink Solutions: the card now links to their website
 Hani reported that hovering over the iThink Solutions card did nothing. The
 card had a logo and a description but no website, so neither the logo nor the
