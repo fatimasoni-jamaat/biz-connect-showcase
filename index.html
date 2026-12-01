@@ -452,6 +452,10 @@ section{scroll-margin-top:calc(var(--parent-nav-h) + 78px)}
 .sched-hour{font-family:"Marcellus",serif;font-size:1.05rem;color:var(--ink-3);padding-top:1.05rem;font-variant-numeric:tabular-nums;white-space:nowrap}
 .sched .sess{margin-bottom:0}
 .sched-blank{border:1px dashed var(--rule)}
+/* two sessions in one hour on one day share a cell. the last card takes the
+   spare height so the cell ends level with its neighbour. */
+.sched-stack{display:flex;flex-direction:column;gap:.75rem}
+.sched-stack .sess:last-child{flex:1}
 /* The hour sits on the card only on mobile, where the rail is gone. */
 .sess-when{display:none}
 @media (max-width:880px){
@@ -853,16 +857,17 @@ footer{background:var(--surface-2);border-top:1px solid var(--rule);padding-bloc
            with it. The React page derives both from the array instead, so this
            file is the only one where they can drift.
 
-           Speakers is 20, the length of SPEAKERS on the React page — down
-           from 23 on 23 Nov, three speakers having come off since (see
-           CHANGELOG.md, which is not published). It had gone
+           Speakers is 21, the length of SPEAKERS on the React page — 23 on
+           23 Nov, 20 after three came off (see CHANGELOG.md, which is not
+           published), 21 since 1 Dec with one added. It had gone
            stale twice: 18 when the 3 Nov schedule landed, 20 when Demitrus T.
-           Evans joined on 9 Nov. Sessions is 12 — the named non-keynote rows in
-           the agenda, 12 of 14, the two keynotes being advertised separately by
+           Evans joined on 9 Nov. Sessions is 13 — the named non-keynote rows in
+           the agenda, 13 of 15 since the Sunday 1:00 pm introduction was added
+           on 1 Dec, the two keynotes being advertised separately by
            the tile's own subtitle. Re-count both after any agenda change. -->
       <li><svg class="ic" aria-hidden="true"><use href="#i-store"></use></svg><b>86</b><span class="g-l">Exhibitors</span><span class="g-s">Signed so far, more to come</span></li>
-      <li><svg class="ic" aria-hidden="true"><use href="#i-users"></use></svg><b>20</b><span class="g-l">Speakers</span><span class="g-s">Confirmed so far, more to come</span></li>
-      <li><svg class="ic" aria-hidden="true"><use href="#i-mic"></use></svg><b>12</b><span class="g-l">Sessions</span><span class="g-s">Plus two keynotes</span></li>
+      <li><svg class="ic" aria-hidden="true"><use href="#i-users"></use></svg><b>21</b><span class="g-l">Speakers</span><span class="g-s">Confirmed so far, more to come</span></li>
+      <li><svg class="ic" aria-hidden="true"><use href="#i-mic"></use></svg><b>13</b><span class="g-l">Sessions</span><span class="g-s">Plus two keynotes</span></li>
       <li><svg class="ic" aria-hidden="true"><use href="#i-ticket"></use></svg><b>Free</b><span class="g-l">Entry</span><span class="g-s">Pre-registration required</span></li>
     </ul>
 
@@ -1105,7 +1110,7 @@ footer{background:var(--surface-2);border-top:1px solid var(--rule);padding-bloc
         <p class="sess-time">Keynote</p>        <h4>CEO Stories</h4>
         <p class="sess-note">Prominent CEOs share their journeys and learnings &mdash; so you don&rsquo;t make the same mistake.</p>
         <div class="spk-row">
-          <span class="spk"><span class="spk-av" data-i="ZR" style="--av-tint:#4a2470"><img src="img/speaker-zain-raj.jpg" alt="" loading="lazy" onerror="this.remove()"></span><span class="spk-n">Zain Raj<small>Chairman &amp; CEO, Shapiro+Raj</small></span></span>
+          <span class="spk"><span class="spk-av" data-i="ZR" style="--av-tint:#8b4bbf"><img src="img/speaker-zain-raj.jpg" alt="" loading="lazy" onerror="this.remove()"></span><span class="spk-n">Zain Raj<small>Chairman &amp; CEO, Shapiro+Raj</small></span></span>
         </div>
       </article>
       <p class="sched-hour">12:00 pm</p>
@@ -1144,7 +1149,17 @@ footer{background:var(--surface-2);border-top:1px solid var(--rule);padding-bloc
           <span class="spk"><span class="spk-av" data-i="SK" style="--av-tint:#4a2470"><img src="img/speaker-shabbir-katabji.jpg" alt="" loading="lazy" onerror="this.remove()"></span><span class="spk-n">Shabbir Katabji<small>B&amp;H International LLC</small></span></span>
         </div>
       </article>
-      <article class="sess rv" style="--o:105">
+      <!-- Sunday 1:00 pm holds two sessions: a 1:00 introduction and the 1:20
+           session. Both sit in one grid cell, so the wrapper carries the
+           mobile order and the cards keep their sequence. -->
+      <div class="sched-stack" style="--o:105">
+      <article class="sess rv">
+        <p class="sess-when">1:00 pm</p>        <h4>OPEN Introduction</h4>
+        <div class="spk-row">
+          <span class="spk"><span class="spk-av" data-i="AC" style="--av-tint:#4a2470"><img src="img/speaker-aamir-chalisa.jpg" alt="" loading="lazy" onerror="this.remove()"></span><span class="spk-n">Aamir Chalisa<small>Chairman, OPEN Chicago</small></span></span>
+        </div>
+      </article>
+      <article class="sess rv">
         <!-- Starts at 1:20 pm, not on the hour. The rail beside it still reads
              1:00 pm because Saturday's workshop in the same row does start
              then, so the card says its own start time. .sess-starts is the
@@ -1152,9 +1167,10 @@ footer{background:var(--surface-2);border-top:1px solid var(--rule);padding-bloc
         <p class="sess-when">1:20 pm</p>        <p class="sess-time sess-starts">Starts 1:20 pm</p>        <h4>Sell Differently: the mindset shift that changes everything</h4>
         <p class="sess-note">What if your biggest sales barrier isn&rsquo;t your strategy, your skills or your pipeline &mdash; but your mindset? How a shift in perspective can transform the way you sell, influence and win.</p>
         <div class="spk-row">
-          <span class="spk"><span class="spk-av" data-i="TA" style="--av-tint:#4a2470"><img src="img/speaker-tasneem-talib-ali.jpg" alt="" loading="lazy" onerror="this.remove()"></span><span class="spk-n">Tasneem Talib Ali</span></span>
+          <span class="spk"><span class="spk-av" data-i="TA" style="--av-tint:#8b4bbf"><img src="img/speaker-tasneem-talib-ali.jpg" alt="" loading="lazy" onerror="this.remove()"></span><span class="spk-n">Tasneem Talib Ali</span></span>
         </div>
       </article>
+      </div>
       <p class="sched-hour">2:00 pm</p>
       <article class="sess rv" style="--o:6">
         <p class="sess-when">2:00 pm</p>        <h4>Manufacturing Opportunities</h4>
@@ -1172,11 +1188,11 @@ footer{background:var(--surface-2);border-top:1px solid var(--rule);padding-bloc
         <p class="sess-when">2:00 pm</p>        <h4>Biz Lifecycle: from start to finish</h4>
         <p class="sess-note">Lessons on ideation, starting, sustaining, growing and scaling a business, including women&rsquo;s entrepreneurship.</p>
         <div class="spk-row">
-          <span class="spk"><span class="spk-av" data-i="TK" style="--av-tint:#8b4bbf"><img src="img/speaker-tasneem-khokha.jpg" alt="" loading="lazy" onerror="this.remove()"></span><span class="spk-n">Tasneem Khokha</span></span>
-          <span class="spk"><span class="spk-av" data-i="MK" style="--av-tint:#6b2f9e"><img src="img/speaker-mustaali-kanchwala.jpg" alt="" loading="lazy" onerror="this.remove()"></span><span class="spk-n">Mustaali Kanchwala</span></span>
-          <span class="spk"><span class="spk-av" data-i="AS" style="--av-tint:#4a2470"><img src="img/speaker-ammar-saifuddin.jpg" alt="" loading="lazy" onerror="this.remove()"></span><span class="spk-n">Ammar Saifuddin</span></span>
-          <span class="spk"><span class="spk-av" data-i="HB" style="--av-tint:#8b4bbf"><img src="img/speaker-husaina-badshah.jpg" alt="" loading="lazy" onerror="this.remove()"></span><span class="spk-n">Husaina Badshah</span></span>
-          <span class="spk"><span class="spk-av" data-i="MZ" style="--av-tint:#6b2f9e"><img src="img/speaker-munira-zahabi.jpg" alt="" loading="lazy" onerror="this.remove()"></span><span class="spk-n">Munira Zahabi</span></span>
+          <span class="spk"><span class="spk-av" data-i="TK" style="--av-tint:#6b2f9e"><img src="img/speaker-tasneem-khokha.jpg" alt="" loading="lazy" onerror="this.remove()"></span><span class="spk-n">Tasneem Khokha</span></span>
+          <span class="spk"><span class="spk-av" data-i="MK" style="--av-tint:#4a2470"><img src="img/speaker-mustaali-kanchwala.jpg" alt="" loading="lazy" onerror="this.remove()"></span><span class="spk-n">Mustaali Kanchwala</span></span>
+          <span class="spk"><span class="spk-av" data-i="AS" style="--av-tint:#8b4bbf"><img src="img/speaker-ammar-saifuddin.jpg" alt="" loading="lazy" onerror="this.remove()"></span><span class="spk-n">Ammar Saifuddin</span></span>
+          <span class="spk"><span class="spk-av" data-i="HB" style="--av-tint:#6b2f9e"><img src="img/speaker-husaina-badshah.jpg" alt="" loading="lazy" onerror="this.remove()"></span><span class="spk-n">Husaina Badshah</span></span>
+          <span class="spk"><span class="spk-av" data-i="MZ" style="--av-tint:#4a2470"><img src="img/speaker-munira-zahabi.jpg" alt="" loading="lazy" onerror="this.remove()"></span><span class="spk-n">Munira Zahabi</span></span>
         </div>
       </article>
       <p class="sched-hour">3:00 pm</p>
@@ -1288,31 +1304,35 @@ footer{background:var(--surface-2);border-top:1px solid var(--rule);padding-bloc
         <div class="spk-card-body"><h4>Demitrus T. Evans</h4><p class="spk-title">International business attorney; Illinois District Export Council, TEIL Firms</p><p class="spk-session">Insights for Manufacturers</p><details class="spk-more"><summary>Read bio</summary><p>An international business attorney, entrepreneur, educator and global trade advocate with more than 28 years of legal experience, and a U.S. Department of Commerce appointee to the Illinois District Export Council. She works with Illinois businesses on the legal complexities of exporting, entering international markets and building sustainable global partnerships, and on protecting their commercial interests abroad.</p></details></div>
       </article>
       <article class="spk-card">
-        <span class="spk-card-av" data-i="TA" style="--av-tint:#4a2470"><img src="img/speaker-tasneem-talib-ali.jpg" alt="" loading="lazy" onerror="this.remove()"></span>
+        <span class="spk-card-av" data-i="AC" style="--av-tint:#4a2470"><img src="img/speaker-aamir-chalisa.jpg" alt="" loading="lazy" onerror="this.remove()"></span>
+        <div class="spk-card-body"><h4>Aamir Chalisa</h4><p class="spk-title">Chairman, OPEN Chicago</p><p class="spk-session">OPEN Introduction</p><details class="spk-more"><summary>Read bio</summary><p>Chairman of OPEN Chicago and Chief Operating Officer of OPEN Global, with 35 years of experience in the insurance and financial services industry and a record of growing diversity in corporate America. He is active in many diverse communities, leads several Pakistani nonprofit organisations and helps foster business and entrepreneurial relationships between Pakistan-based companies and businesses in the USA. He is the author of &ldquo;Leadership Beyond Borders&rdquo;, on discovering diversity and volunteerism across two continents.</p></details></div>
+      </article>
+      <article class="spk-card">
+        <span class="spk-card-av" data-i="TA" style="--av-tint:#8b4bbf"><img src="img/speaker-tasneem-talib-ali.jpg" alt="" loading="lazy" onerror="this.remove()"></span>
         <div class="spk-card-body"><h4>Tasneem Talib Ali</h4><p class="spk-title">Founder, Fervent Living</p><p class="spk-session">Sell Differently</p><details class="spk-more"><summary>Read bio</summary><p>A leadership coach and trainer focused on building confident, resilient and growth-oriented people, through leadership and mindset training, one-to-one coaching and group programmes. She also holds a senior leadership position at Kantar, bringing over 20 years of experience across multiple markets to the blend of business acumen and practical coaching she teaches.</p></details></div>
       </article>
       <article class="spk-card">
-        <span class="spk-card-av" data-i="TK" style="--av-tint:#8b4bbf"><img src="img/speaker-tasneem-khokha.jpg" alt="" loading="lazy" onerror="this.remove()"></span>
+        <span class="spk-card-av" data-i="TK" style="--av-tint:#6b2f9e"><img src="img/speaker-tasneem-khokha.jpg" alt="" loading="lazy" onerror="this.remove()"></span>
         <div class="spk-card-body"><h4>Tasneem Khokha</h4><p class="spk-session">Biz Lifecycle</p></div>
       </article>
       <article class="spk-card">
-        <span class="spk-card-av" data-i="MK" style="--av-tint:#6b2f9e"><img src="img/speaker-mustaali-kanchwala.jpg" alt="" loading="lazy" onerror="this.remove()"></span>
+        <span class="spk-card-av" data-i="MK" style="--av-tint:#4a2470"><img src="img/speaker-mustaali-kanchwala.jpg" alt="" loading="lazy" onerror="this.remove()"></span>
         <div class="spk-card-body"><h4>Mustaali Kanchwala</h4><p class="spk-session">Biz Lifecycle</p></div>
       </article>
       <article class="spk-card">
-        <span class="spk-card-av" data-i="AS" style="--av-tint:#4a2470"><img src="img/speaker-ammar-saifuddin.jpg" alt="" loading="lazy" onerror="this.remove()"></span>
+        <span class="spk-card-av" data-i="AS" style="--av-tint:#8b4bbf"><img src="img/speaker-ammar-saifuddin.jpg" alt="" loading="lazy" onerror="this.remove()"></span>
         <div class="spk-card-body"><h4>Ammar Saifuddin</h4><p class="spk-session">Biz Lifecycle</p></div>
       </article>
       <article class="spk-card">
-        <span class="spk-card-av" data-i="HB" style="--av-tint:#8b4bbf"><img src="img/speaker-husaina-badshah.jpg" alt="" loading="lazy" onerror="this.remove()"></span>
+        <span class="spk-card-av" data-i="HB" style="--av-tint:#6b2f9e"><img src="img/speaker-husaina-badshah.jpg" alt="" loading="lazy" onerror="this.remove()"></span>
         <div class="spk-card-body"><h4>Husaina Badshah</h4><p class="spk-session">Biz Lifecycle</p></div>
       </article>
       <article class="spk-card">
-        <span class="spk-card-av" data-i="MZ" style="--av-tint:#6b2f9e"><img src="img/speaker-munira-zahabi.jpg" alt="" loading="lazy" onerror="this.remove()"></span>
+        <span class="spk-card-av" data-i="MZ" style="--av-tint:#4a2470"><img src="img/speaker-munira-zahabi.jpg" alt="" loading="lazy" onerror="this.remove()"></span>
         <div class="spk-card-body"><h4>Munira Zahabi</h4><p class="spk-session">Biz Lifecycle</p></div>
       </article>
       <article class="spk-card key">
-        <span class="spk-card-av" data-i="ZR" style="--av-tint:#4a2470"><img src="img/speaker-zain-raj.jpg" alt="" loading="lazy" onerror="this.remove()"></span>
+        <span class="spk-card-av" data-i="ZR" style="--av-tint:#8b4bbf"><img src="img/speaker-zain-raj.jpg" alt="" loading="lazy" onerror="this.remove()"></span>
         <div class="spk-card-body"><p class="key-badge">Keynote</p><h4>Zain Raj</h4><p class="spk-title">Chairman &amp; CEO, Shapiro+Raj</p><p class="spk-session">CEO Stories</p><details class="spk-more"><summary>Read bio</summary><p>Journey of entrepreneurship and the joys and struggles. Think beyond the conventional wisdom. Learn about creating and running your business from a different approach &mdash; and personal brand development.</p><p>Zain is the Chairman and CEO of Shapiro+Raj, a top-ten independent insights and inspiration company in North America. He is also the founder and CEO of ZedNext, an ideas incubator that takes an objective and disruptive look at trends to help marketers and business leaders realize their full potential in today&rsquo;s data-driven, AI-obsessed, and insights-led world. His science-based methodologies provide clear and actionable ways to help companies deliver sustainable growth in the continually reshaping landscape.</p></details></div>
       </article>
     </div>
