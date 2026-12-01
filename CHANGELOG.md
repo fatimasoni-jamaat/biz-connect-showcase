@@ -29,7 +29,7 @@ and do not need to be served (harmless if they are).
 Hani asked for logos on the exhibitor cards that had only a monogram. Seven
 now have one: AMAZ, Avicenna Clinical Research, DM Clinical Research, Raihaan
 Oudh, Reliant Billing Services LLC, Taza Construction and The Ink Well. Logos
-on the floor go from 48 to 55 of 86.
+on the floor go from 49 to 56 of 86.
 
 **How each site was tied to the business.** Each is the domain of the email
 address that exhibitor registered with in the committee's sheet. None was
@@ -41,13 +41,44 @@ subjects' own sites. It was done on Hani's explicit instruction, and nobody at
 these businesses was asked. A logo supplied by the exhibitor should replace
 the matching `img/exhibitor-<name>.png` if one arrives.
 
-**Still without a logo: 31.** Bohri & Associates (site is a "Coming Soon"
+**Still without a logo: 30.** Bohri & Associates (site is a "Coming Soon"
 placeholder), Popular Sign & Fences (site did not respond), Smooth Solutions
 Medspa (site offers only a wave mark), Ambees + Viking (two brands, one
-card), and 27 who registered with a Gmail, Yahoo or Hotmail address, so
+card), and 26 who registered with a Gmail, Yahoo or Hotmail address, so
 nothing identifies their website.
 
 Deploy: copy `index.html` and the seven new `img/exhibitor-*.png` files.
+
+### iThink Solutions: the card now links to their website
+Hani reported that hovering over the iThink Solutions card did nothing. The
+card had a logo and a description but no website, so neither the logo nor the
+name was a link. Both now open `https://ithinksolutions.ai/` in a new tab,
+like every other card with a website.
+
+The address was not on record: they registered with a Gmail address. It was
+found by trying the business name as a domain and is published because the
+page carries, almost word for word, the description the exhibitor supplied
+through Mansoor on 12 Nov. It returns 200. Worth a confirmation from the
+exhibitor.
+
+Deploy: copy `index.html`.
+
+### Remotation: logo, description and website
+Remotation was already on the exhibitor floor as a name and a pavilion. Hani
+passed on a forwarded WhatsApp message from the exhibitor with a description,
+a website and a logo file, and asked for them on the site. The card now shows
+all three.
+
+- **Description:** the exhibitor's own words, carried as written.
+- **Website:** `https://remotation.com/`. The message read "remotation.con";
+  the `.com` address returns 200 and the site names the same founder and the
+  same Houston and Karachi offices.
+- **Logo:** `img/exhibitor-remotation.png`, the file they sent, resized to
+  640px wide with its off-white background lifted to white.
+- The pavilion stays as the committee's sheet has it, Real Estate &
+  Construction. The exhibitor count stays at 86.
+
+Deploy: copy `index.html` and `img/exhibitor-remotation.png`.
 
 ### Insights for Manufacturers: Turan Quettawala removed
 Hani sent the session card with two things circled for removal: Turan
