@@ -25,6 +25,37 @@ and do not need to be served (harmless if they are).
 
 ## Unreleased
 
+### iThink Solutions: the card now links to their website
+Hani reported that hovering over the iThink Solutions card did nothing. The
+card had a logo and a description but no website, so neither the logo nor the
+name was a link. Both now open `https://ithinksolutions.ai/` in a new tab,
+like every other card with a website.
+
+The address was not on record: they registered with a Gmail address. It was
+found by trying the business name as a domain and is published because the
+page carries, almost word for word, the description the exhibitor supplied
+through Mansoor on 12 Nov. It returns 200. Worth a confirmation from the
+exhibitor.
+
+Deploy: copy `index.html`.
+
+### Remotation: logo, description and website
+Remotation was already on the exhibitor floor as a name and a pavilion. Hani
+passed on a forwarded WhatsApp message from the exhibitor with a description,
+a website and a logo file, and asked for them on the site. The card now shows
+all three.
+
+- **Description:** the exhibitor's own words, carried as written.
+- **Website:** `https://remotation.com/`. The message read "remotation.con";
+  the `.com` address returns 200 and the site names the same founder and the
+  same Houston and Karachi offices.
+- **Logo:** `img/exhibitor-remotation.png`, the file they sent, resized to
+  640px wide with its off-white background lifted to white.
+- The pavilion stays as the committee's sheet has it, Real Estate &
+  Construction. The exhibitor count stays at 86.
+
+Deploy: copy `index.html` and `img/exhibitor-remotation.png`.
+
 ### Insights for Manufacturers: Turan Quettawala removed
 Hani sent the session card with two things circled for removal: Turan
 Quettawala's half of the description ("From 12:00 to 12:30, Turan Quettawala
