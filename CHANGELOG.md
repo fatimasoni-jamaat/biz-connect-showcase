@@ -25,6 +25,27 @@ and do not need to be served (harmless if they are).
 
 ## Unreleased
 
+### Sunday 2:30 pm: Growing and scaling your business, with Mohammad Millwala
+Hani asked for a new session on Sunday 6 December from 2:30 to 3:00 pm,
+"Growing and scaling your business", and sent the speaker's portrait and bio.
+
+- **Agenda:** the Sunday 2:00 pm cell now holds two cards, Biz Lifecycle and
+  then the new session, labelled "2:30 – 3:00 pm". Saturday's side of the row
+  is unchanged. No description was supplied, so the card is a title and a
+  speaker.
+- **Speaker grid:** Mohammad Millwala is added as "CEO, DM Clinical Research",
+  with a collapsed bio condensed from the text supplied to the third-person
+  form the other bios use.
+- **Spelling:** the text sent heads him "Mohammed Millwala" and calls him
+  "Mohammad" in the bio. SCRS, ACRP and his company's press releases spell it
+  Mohammad, so that is used.
+- **Photo:** `img/speaker-mohammad-millwala.jpg`, cropped from the image
+  supplied.
+- **Counts:** the hero Speakers tile goes from 27 to 28 and Sessions from 13
+  to 14.
+
+Deploy: copy `index.html` and `img/speaker-mohammad-millwala.jpg`.
+
 ### Export panel added on Saturday at 2:30 pm, with portraits for the panel
 Hani asked for the Illinois District Export Council panel to be added "for
 Dec 5 at 2:30PM" and sent seven portraits, named by file.
