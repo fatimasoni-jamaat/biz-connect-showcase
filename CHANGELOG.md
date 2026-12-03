@@ -25,6 +25,17 @@ and do not need to be served (harmless if they are).
 
 ## Unreleased
 
+### Rise and Crumble is now "Rise & Crumble"
+Hani asked for the exhibitor card's name to read "Rise & Crumble", matching
+how the business writes its own name in the description added earlier the
+same day. The committee's sheet still has "Rise and Crumble".
+
+The logo file is renamed to match, from `img/exhibitor-rise-and-crumble.jpg`
+to `img/exhibitor-rise-crumble.jpg`. The image itself is unchanged.
+
+Deploy: copy `index.html` and `img/exhibitor-rise-crumble.jpg`, and remove
+`img/exhibitor-rise-and-crumble.jpg`.
+
 ### Rise and Crumble: new description
 Hani sent a replacement description for the Rise and Crumble exhibitor card.
 The old text was the registrant's note to the committee from the sign-up
