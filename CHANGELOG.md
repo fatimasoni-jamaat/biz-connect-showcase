@@ -25,6 +25,25 @@ and do not need to be served (harmless if they are).
 
 ## Unreleased
 
+### Mansoor Anjarwala joins the AI panel
+With his portrait. The AI session goes from five speakers to six, and the hero
+tile from **28 to 29**.
+
+He is appended after Shams's five rather than placed among them, in both the
+agenda rail and the speaker grid, because that order is the panel as Shams sent
+it on 29 November and is not ours to reshuffle.
+
+**Twenty-one other speakers changed colour.** Avatar tints are assigned by
+position in the array, so inserting at index 7 rotates every tint below it.
+The new values were computed by running the React app's own assignment over the
+updated list rather than chosen by hand, so the two sites still agree &mdash;
+verified name by name across all 29. Nobody sharing initials shares a tint.
+
+The portrait is 360x360 at quality 82, cropped head-and-shoulders from the
+5472x3648 original to match the framing of the other twenty-eight.
+
+Deploy: copy `index.html` and `img/`.
+
 ### Rise and Crumble is now "Rise & Crumble"
 Hani asked for the exhibitor card's name to read "Rise & Crumble", matching
 how the business writes its own name in the description added earlier the
