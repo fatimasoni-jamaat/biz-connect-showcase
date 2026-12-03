@@ -25,6 +25,27 @@ and do not need to be served (harmless if they are).
 
 ## Unreleased
 
+### Mansoor Anjarwala gets a title and a bio, on his card only
+Both supplied by him. The title reads **Founder and Partner, Xcelacore AI**, and
+the bio sits behind the usual "Read bio" disclosure in the speakers grid.
+
+**It is deliberately absent from the agenda rail.** A title set on a speaker
+normally shows twice &mdash; on the profile card and as a `<small>` under the name
+in every agenda chip. That is why the 2 December version came back off: in the
+rail it was the one title among six names and it pushed the other panellists
+around. The React app marks the entry `cardTitleOnly`, and this file simply
+does not carry the `<small>`. Keep it that way on any resync.
+
+The supplied text opened with a "Mansoor Anjarwala &mdash; Founder and Partner,
+Xcelacore" heading line, which is dropped: the card prints his name and title
+directly above the bio, so it would read twice.
+
+The title says "Xcelacore AI" and the bio says "Xcelacore" throughout. Both are
+as supplied &mdash; the company is Xcelacore, and Xcelacore AI is how it appears on
+the exhibitor floor of this same page.
+
+Deploy: copy `index.html`.
+
 ### Mansoor Anjarwala joins the AI panel
 With his portrait. The AI session goes from five speakers to six, and the hero
 tile from **28 to 29**.
