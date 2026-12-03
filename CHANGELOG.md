@@ -39,12 +39,9 @@ The new values were computed by running the React app's own assignment over the
 updated list rather than chosen by hand, so the two sites still agree &mdash;
 verified name by name across all 29. Nobody sharing initials shares a tint.
 
-His card and rail chip carry **Founder and Partner, Xcelacore AI**. He is the
-only one of the six with a title, so it reads as a billing rather than an
-accident &mdash; worth knowing before anyone adds or removes others. He writes it
-"XcelacoreAI"; it is set as "Xcelacore AI" to match their own exhibitor card on
-this same page, which has read that way since 23 October. One page, one
-spelling.
+He carries **no title**, by his own instruction. It read "Founder and Partner,
+Xcelacore AI" for a single deploy before he took it back off, so all six on the
+panel now show a name and nothing else.
 
 The portrait is 360x360 at quality 82, cropped head-and-shoulders from the
 5472x3648 original to match the framing of the other twenty-eight.
