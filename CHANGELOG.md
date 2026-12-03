@@ -25,6 +25,21 @@ and do not need to be served (harmless if they are).
 
 ## Unreleased
 
+### Rise and Crumble: new description
+Hani sent a replacement description for the Rise and Crumble exhibitor card.
+The old text was the registrant's note to the committee from the sign-up
+sheet ("Hi! I would love a chance to showcase…"). The card now reads:
+
+> Rise & Crumble is a home-based bakery specializing in handcrafted artisan
+> sourdough breads and thoughtfully created desserts. From flavored sourdough
+> loaves to specialty desserts, every creation is made with care, creativity,
+> and attention to detail.
+
+The card's name stays "Rise and Crumble", as the committee's sheet has it; the
+new text writes it with an ampersand. The logo and pavilion are unchanged.
+
+Deploy: copy `index.html`.
+
 ### Sunday 2:30 pm: Growing and scaling your business, with Mohammad Millwala
 Hani asked for a new session on Sunday 6 December from 2:30 to 3:00 pm,
 "Growing and scaling your business", and sent the speaker's portrait and bio.
