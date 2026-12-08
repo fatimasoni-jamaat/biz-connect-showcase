@@ -25,6 +25,25 @@ and do not need to be served (harmless if they are).
 
 ## Unreleased
 
+### Thank-you notice on every visit
+Hani asked, after the event, for a notice that appears every time someone
+opens or reloads the site. It is a centred pop-up over a dimmed page:
+
+> Thank you to all the exhibitors, attendees and organizing committee to make
+> Biz Connect a success!
+> Stay tuned for the 2027 Biz Connect Expo.
+
+It has a "Follow us on Instagram" button that opens
+`https://www.instagram.com/chicagotr53/` in a new tab, and a "Close" button.
+Esc or a click outside the box also closes it.
+
+Nothing is remembered, on purpose: closing it lasts only until the next load,
+because the request was for it to show on every visit and reload. To take it
+down, remove the `<dialog class="thanks">` and the small script under it near
+the end of `index.html`.
+
+Deploy: copy `index.html`.
+
 ### Mansoor Anjarwala gets a title and a bio, on his card only
 Both supplied by him. The title reads **Founder and Partner, Xcelacore AI**, and
 the bio sits behind the usual "Read bio" disclosure in the speakers grid.

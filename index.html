@@ -138,6 +138,16 @@ img{max-width:100%}
   transition:transform .16s ease, background .16s, color .16s, border-color .16s;
 }
 .btn:active{transform:translateY(1px)}
+/* ---------- thank-you notice ----------
+   A modal shown on every load once the event was over. Nothing is remembered
+   on purpose: the request was for it to appear on every visit and reload. */
+.thanks{margin:auto;border:1px solid var(--gold-line);background:var(--surface);color:var(--ink);padding:2rem 1.75rem 1.7rem;width:min(34rem,calc(100vw - 2rem));max-width:none;text-align:center;box-shadow:0 24px 60px -20px rgba(20,10,30,.6)}
+.thanks::backdrop{background:rgba(21,12,29,.62)}
+.thanks h2{font-size:clamp(1.25rem,3.4vw,1.6rem);line-height:1.3;color:var(--violet);margin-bottom:.75rem}
+.thanks p{color:var(--ink-2);margin:0 0 1.4rem}
+.thanks-actions{display:flex;flex-wrap:wrap;gap:.7rem;justify-content:center}
+.thanks-actions form{margin:0}
+.thanks button.btn{cursor:pointer;background:none}
 .btn-primary{background:var(--violet);color:var(--on-violet);border-color:var(--violet)}
 .btn-primary:hover{background:color-mix(in srgb,var(--violet) 82%, var(--ink))}
 .btn-ghost{border-color:var(--rule-strong);color:var(--ink)}
@@ -1989,6 +1999,29 @@ footer{background:var(--surface-2);border-top:1px solid var(--rule);padding-bloc
     </div>
   </div>
 </footer>
+
+<!-- Thank-you notice, added after the event. It opens on every load and is not
+     remembered. It sits here, after the footer, so nothing renders above the
+     nav and the embedded-host detection is not tripped. Remove the dialog and
+     the small script under it to take it down. -->
+<dialog class="thanks" id="thanks" aria-labelledby="thanks-h">
+  <h2 id="thanks-h">Thank you to all the exhibitors, attendees and organizing committee to make Biz Connect a success!</h2>
+  <p>Stay tuned for the 2027 Biz Connect Expo.</p>
+  <div class="thanks-actions">
+    <a class="btn btn-primary" href="https://www.instagram.com/chicagotr53/" target="_blank" rel="noopener noreferrer">Follow us on Instagram<span class="sr-only"> (opens in a new tab)</span></a>
+    <form method="dialog"><button class="btn btn-ghost" type="submit">Close</button></form>
+  </div>
+</dialog>
+<script>
+(function () {
+  var d = document.getElementById("thanks");
+  if (!d) return;
+  /* showModal gives the backdrop, focus trap and Esc for free. A browser
+     without it still shows the notice, just not as a modal. */
+  try { d.showModal(); } catch (e) { d.setAttribute("open", ""); }
+  d.addEventListener("click", function (e) { if (e.target === d) d.close(); });
+})();
+</script>
 
 <script>
 (function () {
